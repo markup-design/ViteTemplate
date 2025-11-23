@@ -24,9 +24,6 @@ type ConnectedAppProps = PropsFromRedux;
 
 const App: React.FC<ConnectedAppProps> = ({ dispatch, pageStack }) => {
   const handleBackClick = () => {
-    // Logic to navigate back to Home page
-    // This would typically involve dispatching an action to change the page state
-    // For example:
     dispatch({ type: PageActions.PAGE_BACK });
   };
 
