@@ -20,9 +20,15 @@ const SettingsPage: React.FC<SettingsPageProps> = ({ loggedIn }) => {
         <Stack spacing={2} direction="column">
           <div>
             <h2>Audio</h2>
+            <div>Setting 1</div>
+            <div>Setting 2</div>
+            <div>Setting 3</div>
           </div>
           <div>
             <h2>Key Binds</h2>
+            <div>Setting 1</div>
+            <div>Setting 2</div>
+            <div>Setting 3</div>
           </div>
         </Stack>
       </Grid>
