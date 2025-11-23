@@ -6,6 +6,7 @@ import { Page } from '../../store/pages/PageSlice';
 
 // components
 import HomePage from './Home';
+import SettingsPage from './Settings';
 
 // utils
 import { PageNames } from '../../utils/constants/PageConstants';
@@ -28,11 +29,11 @@ const PageDisplay: React.FC<ConnectedMenuProps> = ({ page }) => {
   }
 
   switch (page.name) {
-    case PageNames.Home:
+    case PageNames.HOME:
       return <HomePage />;
-    case PageNames.Settings:
-      return <div>Settings Page Content</div>;
-    case PageNames.Game:
+    case PageNames.SETTINGS:
+      return <SettingsPage />;
+    case PageNames.GAME:
       return <div>Game Page Content</div>;
     default:
       return <HomePage />;

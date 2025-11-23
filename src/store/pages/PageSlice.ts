@@ -7,14 +7,15 @@ export interface Page {
 
 const initialState: Page = {};
 
-const userSlice = createSlice({
+const pageSlice = createSlice({
   name: 'page',
   initialState,
   reducers: {
     setPage(state: Page, action: PayloadAction<string>) {
+      console.log('[test] Setting page to:', action.payload);
       state.name = action.payload;
     },
   },
 });
 
-export default userSlice;
+export default pageSlice;

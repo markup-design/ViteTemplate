@@ -1,5 +1,5 @@
 export enum PageNames {
-  Game = 'game',
-  Home = 'home',
-  Settings = 'settings',
+  GAME = 'game',
+  HOME = 'home',
+  SETTINGS = 'settings',
 }
