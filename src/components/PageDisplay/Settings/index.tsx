@@ -8,7 +8,7 @@ import Stack from '@mui/material/Stack';
 // types
 import { Page } from '../../../store/pages/PageSlice';
 
-interface SettingsPageProps extends Page {
+interface SettingsPageProps {
   loggedIn?: boolean; // Optional prop
 }
 

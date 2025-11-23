@@ -21,7 +21,7 @@ const mapStateToProps = (state: any) => {
 const connector = connect(mapStateToProps);
 type PropsFromRedux = ConnectedProps<typeof connector>;
 
-type ConnectedMenuProps = PropsFromRedux & Page;
+type ConnectedMenuProps = PropsFromRedux;
 
 const PageDisplay: React.FC<ConnectedMenuProps> = ({ page }) => {
   if (!page) {

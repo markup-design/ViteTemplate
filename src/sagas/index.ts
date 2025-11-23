@@ -1,3 +1,4 @@
+// @ts-ignore
 import { all } from 'redux-saga/effects';
 
 import PageSaga from './PageSaga';

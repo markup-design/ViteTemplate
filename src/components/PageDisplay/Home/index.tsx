@@ -8,7 +8,7 @@ import Stack from '@mui/material/Stack';
 
 // types
 import { Page } from '../../../store/pages/PageSlice';
-import PageActions, { PageSetAction } from '../../../sagas/PageActions';
+import PageActions from '../../../sagas/PageActions';
 import { PageNames } from '../../../utils/constants/PageConstants';
 
 const mapStateToProps = (state: any) => {
@@ -20,11 +20,10 @@ const mapStateToProps = (state: any) => {
 
 const connector = connect(mapStateToProps);
 type PropsFromRedux = ConnectedProps<typeof connector>;
-type ConnectedHomeProps = PropsFromRedux & Page;
+type ConnectedHomeProps = PropsFromRedux;
 
 const HomePage: React.FC<ConnectedHomeProps> = ({ dispatch }) => {
   const handleSettingButtonClick = () => {
-    // Logic to navigate to Settings page
     dispatch({ type: PageActions.PAGE_SET, payload: PageNames.SETTINGS });
   };
 
